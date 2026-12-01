@@ -41,6 +41,13 @@ Most of my professional work is not publicly available. The repositories here ar
 
 ## Projects
 
+### [Table Grid](https://github.com/DavidoffichW/table-grid)
+A computer vision study of raster table recognition, comparing classical methods, logistic regression, convolutional models and knowledge distillation. Includes synthetic-to-real evaluation, CPU inference benchmarks and reproducible scoring evidence.
+
+[Notebook](https://github.com/DavidoffichW/table-grid/blob/main/table_grid.ipynb) | [Research evidence](https://github.com/DavidoffichW/table-grid/blob/main/EVIDENCE.md)
+
+---
+
 ### [mdrepoatlas](https://github.com/DavidoffichW/mdrepoatlas)
 A Python command-line tool that exports a directory tree and its source files into a single Markdown document.
 
