@@ -8,11 +8,11 @@
 
 I'm a petroleum engineer with over ten years of programming experience. What began as a personal interest in computer science has become an integral part of my engineering work.
 
-I design and develop applications, computational models, and software systems that are implemented and used in day-to-day engineering operations. My work spans data processing, numerical modelling, machine learning, software architecture, and automation.
+I design and develop applications, computational models, and software systems used in day-to-day engineering operations. My work includes production forecasting and allocation, field planning, spatial and temporal modelling, data processing, and automation. My interests in AI extend to computer vision, natural language processing, and physics-informed machine learning.
 
 Outside of work, I spend much of my time exploring different areas of science and computing, experimenting with ideas, and building things out of curiosity.
 
-Most of my professional work is not publicly available. The repositories here are a collection of personal projects, research experiments, and general-purpose adaptations of my engineering work. More recently, I've been experimenting extensively with AI coding agents, particularly Codex and Claude, to revisit older projects, refactor existing code, explore different implementations, and prepare more polished versions for publication on GitHub.
+Most of my professional work is not publicly available. The repositories here are a collection of personal projects, research experiments, and general-purpose adaptations of my engineering work. More recently, I've been experimenting with AI coding agents, particularly Codex and Claude, as part of my development process: revisiting older projects, refactoring code, testing alternative implementations, and preparing them for public use.
 
 ---
 
@@ -26,6 +26,9 @@ Most of my professional work is not publicly available. The repositories here ar
 
 ### Tools and libraries
 
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
